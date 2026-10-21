@@ -46,13 +46,14 @@ h1{margin:0;font-size:2.3rem;letter-spacing:-.03em}
 .socials a:hover svg{transform:scale(1.15) rotate(-8deg)}
 
 /* abstract cards */
-.board{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:150px;gap:14px;grid-template-areas:"rang rang insta" "rang rang outl" "collab collab disc" "wadera wadera wadera"}
+.board{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:150px;gap:14px;grid-template-areas:"rang rang insta" "rang rang outl" "collab collab disc" "wadera wadera stats"}
 .tile{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:var(--text);text-decoration:none;border-radius:26px;background:var(--glass);border:1px solid var(--border);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
 .t-insta{grid-area:insta;border-radius:26px 26px 26px 26px;--h:#ff7a3c}
 .t-rang{grid-area:rang;border-radius:56px 26px 80px 26px;--h:#8b5cf6}
 .t-outl{grid-area:outl;border-radius:26px 26px 26px 26px;--h:#f43f5e}
 .t-disc{grid-area:disc;border-radius:26px 60px 26px 26px;--h:#2dd4bf}
-.t-wadera{grid-area:wadera;border-radius:30px;--h:#6366f1}
+.t-wadera{grid-area:wadera;border-radius:30px 26px 26px 30px;--h:#6366f1}
+.t-stats{grid-area:stats;border-radius:26px 26px 56px 26px;--h:#ff5d8f}
 .t-collab{grid-area:collab;border-radius:26px 26px 26px 44px;--h:#ffb347}
 .tile i,.tile em{position:absolute;pointer-events:none;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .tile i{width:70%;aspect-ratio:1;border-radius:50%;top:-22%;right:-16%;background:radial-gradient(circle at 35% 35%,var(--h),transparent 68%);opacity:.6;filter:blur(6px)}
@@ -64,6 +65,8 @@ h1{margin:0;font-size:2.3rem;letter-spacing:-.03em}
 .t-disc em{border-radius:12px;transform:rotate(20deg)}
 .t-wadera i{top:-70%;right:15%;width:45%}
 .t-wadera em{left:8%;bottom:-25%;width:32%;border-radius:12px;transform:rotate(-12deg)}
+.t-stats i{top:-35%;right:-15%;width:75%}
+.t-stats em{left:12%;top:18%;width:42%;border-radius:50%;border:2px dashed var(--h)}
 .t-collab i{right:auto;left:30%;top:-90%;width:50%}
 .tile:hover,.tile:focus-visible{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px) scale(1.03);border-color:var(--h);box-shadow:0 18px 44px -8px var(--h)}
 .tile:hover i{transform:scale(1.2) translate(-6%,6%)}
@@ -148,6 +151,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #ffb347;outline-offset:3px}
 .t-collab{--dx:0px;--dy:110px;--rot:2deg;animation-delay:.75s}
 .t-disc{--dx:0px;--dy:110px;--rot:-4deg;animation-delay:.9s}
 .t-wadera{--dx:0px;--dy:120px;--rot:0deg;animation-delay:1.05s}
+.t-stats{--dx:110px;--dy:0px;--rot:3deg;animation-delay:1.2s}
 .tile strong::after{content:" \2197";display:inline-block;color:var(--h);opacity:0;transform:translate(-10px,10px);transition:.4s cubic-bezier(.2,.9,.25,1.2)}
 .tile:hover strong::after{opacity:1;transform:none}
 .view.on .card,.view.on .grid>*,.view.on .back,.view.on .page-title{animation:slidein .8s cubic-bezier(.2,.9,.25,1.05) backwards}
@@ -156,7 +160,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #ffb347;outline-offset:3px}
 .view.on .card{animation-delay:.25s}
 .grid>*:nth-child(1){animation-delay:.25s!important}.grid>*:nth-child(2){animation-delay:.35s!important}.grid>*:nth-child(3){animation-delay:.45s!important}.grid>*:nth-child(4){animation-delay:.55s!important}.grid>*:nth-child(5){animation-delay:.65s!important}
 @media(max-width:520px){
- .board{grid-template-columns:repeat(2,1fr);grid-template-areas:"rang rang" "rang rang" "collab collab" "insta outl" "disc disc" "wadera wadera"}
+ .board{grid-template-columns:repeat(2,1fr);grid-template-areas:"rang rang" "rang rang" "collab collab" "insta outl" "disc disc" "wadera wadera" "stats stats"}
  .grid{grid-template-columns:1fr}.btn{width:100%}h1{font-size:2rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -185,6 +189,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid #ffb347;outline-offset:3px}
     <a class="tile t-disc" href="#/discord"><i></i><em></em><strong>Discord</strong><small>meeer</small></a>
     <a class="tile t-wadera" href="https://wadera.meeer.lol/"><i></i><em></em><strong>Wadera HQ</strong><small>Discord server</small></a>
     <a class="tile t-collab" href="collabs/index.html"><i></i><em></em><strong>Collabs</strong><small>Work with me</small></a>
+    <a class="tile t-stats" href="https://stats.meeer.lol/"><i></i><em></em><strong>Stats</strong><small>Music, shows & games</small></a>
   </nav>
 </section>
 
