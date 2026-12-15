@@ -1,0 +1,114 @@
+{
+  "shows": [
+    {
+      "title": "Money Heist",
+      "status": "completed",
+      "poster": "posters/shows/money-heist.jpg"
+    },
+    {
+      "title": "Breaking Bad",
+      "status": "watching",
+      "seasonsWatched": 4,
+      "favorite": true,
+      "favoriteType": "Favourite",
+      "poster": "posters/shows/breaking-bad.jpg"
+    },
+    {
+      "title": "Stranger Things",
+      "status": "completed",
+      "favorite": true,
+      "favoriteType": "Secondary favourite",
+      "poster": "posters/shows/stranger-things.jpg"
+    },
+    {
+      "title": "True Detective",
+      "seasonsWatched": 1,
+      "status": "stopped",
+      "poster": "posters/shows/true-detective.jpg"
+    },
+    {
+      "title": "Steal",
+      "status": "completed",
+      "poster": "posters/shows/steal.jpg"
+    },
+    {
+      "title": "Loki",
+      "status": "completed",
+      "poster": "posters/shows/loki.jpg"
+    },
+    {
+      "title": "Squid Game",
+      "seasonsWatched": 1,
+      "status": "stopped",
+      "poster": "posters/shows/squid-game.jpg"
+    }
+  ],
+  "games": [
+    {
+      "title": "Sifu",
+      "status": "completed",
+      "poster": "posters/games/sifu.jpg"
+    },
+    {
+      "title": "Ghost of Tsushima",
+      "status": "completed",
+      "poster": "posters/games/ghost-of-tsushima.jpg"
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "favorite": true,
+      "poster": "posters/games/red-dead-redemption-2.jpg"
+    },
+    {
+      "title": "GTA V",
+      "status": "completed",
+      "poster": "posters/games/gta-v.jpg"
+    },
+    {
+      "title": "Minecraft",
+      "status": "playing",
+      "poster": "posters/games/minecraft.jpg"
+    },
+    {
+      "title": "Hollow Knight",
+      "status": "completed",
+      "poster": "posters/games/hollow-knight.jpg"
+    },
+    {
+      "title": "Assetto Corsa",
+      "status": "stopped",
+      "poster": "posters/games/assetto-corsa.jpg"
+    },
+    {
+      "title": "Forza Horizon 4",
+      "status": "stopped",
+      "poster": "posters/games/forza-horizon-4.jpg"
+    },
+    {
+      "title": "Counter-Strike 2",
+      "status": "playing",
+      "poster": "posters/games/counter-strike-2.jpg"
+    },
+    {
+      "title": "Valorant",
+      "status": "playing",
+      "poster": "posters/games/valorant.jpg"
+    },
+    {
+      "title": "Rainbow Six Siege",
+      "status": "stopped",
+      "poster": "posters/games/rainbow-six-siege.jpg"
+    },
+    {
+      "title": "Euro Truck Simulator (ETS)",
+      "status": "stopped",
+      "secondaryFavorite": true,
+      "poster": "posters/games/euro-truck-simulator.jpg"
+    },
+    {
+      "title": "Call of Duty",
+      "status": "stopped",
+      "poster": "posters/games/call-of-duty.jpg"
+    }
+  ]
+}

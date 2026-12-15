@@ -1,0 +1,20 @@
+# CSS/JS: 1 day (filenames are not hashed, so keep this short; bump ?v= in the HTML when you change them)
+/*.css
+  Cache-Control: public, max-age=86400
+/*.js
+  Cache-Control: public, max-age=86400
+# images / animated webp: 30 days
+/*.webp
+  Cache-Control: public, max-age=2592000
+/*.jpg
+  Cache-Control: public, max-age=2592000
+/*.png
+  Cache-Control: public, max-age=2592000
+/*.gif
+  Cache-Control: public, max-age=2592000
+/favicon.ico
+  Cache-Control: public, max-age=2592000
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/stats/data.json
+  Cache-Control: public, max-age=0, must-revalidate

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="/stats/">
+<title>Stats — meeer.lol</title>
+<meta name="description" content="Live stats: music, movies, shows and games.">
+<meta name="music:source" content="stats.fm">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.meeer.lol/stats">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="meeer.lol">
+<meta property="og:title" content="Stats — meeer.lol">
+<meta property="og:description" content="Live stats: music, movies, shows and games.">
+<meta property="og:url" content="https://www.meeer.lol/stats">
+<meta property="og:image" content="https://www.meeer.lol/assets/profile.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Stats — meeer.lol">
+<meta name="twitter:description" content="Live stats: music, movies, shows and games.">
+<meta name="twitter:image" content="https://www.meeer.lol/assets/profile.jpg">
+<meta name="theme-color" content="#040405">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/profile.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="/assets/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap"><style>.rv{opacity:1}</style></noscript>
+<link rel="stylesheet" href="/assets/style.css?v=3">
+<link rel="stylesheet" href="/assets/stats.css?v=1">
+</head>
+<body class="sx">
+<div class="ambient"></div>
+<div class="prog" id="prog"></div>
+<div class="bar">
+  <a class="back" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Back</a>
+  <nav class="snav" id="snav" aria-label="Sections">
+    <a href="#music" data-s="music">Music</a><a href="#movies" data-s="movies">Movies</a><a href="#shows" data-s="shows">Shows</a><a href="#games" data-s="games">Games</a>
+  </nav>
+  <span class="crumb">meeer.lol / <b>Stats</b></span>
+</div>
+
+<main class="wrap">
+  <header class="hero2" id="hero">
+    <div class="orb a"></div><div class="orb b"></div>
+    <div class="hero2-in">
+      <p class="eyebrow">Live · updates itself</p>
+      <h1 class="title" id="heroTitle" aria-label="Stats">Stats.</h1>
+      <p class="lede">What I'm listening to, watching and playing, straight from stats.fm and Letterboxd.</p>
+      <div class="pill-live" id="heroPill"><span class="dot"></span><span>checking what's playing…</span></div>
+    </div>
+    <div class="cue"><i></i>Scroll</div>
+  </header>
+
+  <div class="ticker rv" id="ticker" hidden><div class="tr" id="tickerTr"></div></div>
+
+  <section class="sec" id="music" data-sec="music">
+    <div class="sh rv"><span class="no">01</span><h2>Now playing</h2><i class="ln"></i><small id="musicSource"></small></div>
+    <div class="card np-card rv spot" id="np"><div class="sk" style="height:250px;border-radius:0"></div></div>
+  </section>
+
+  <section class="sec" id="scrobbles">
+    <div class="sh rv"><span class="no">02</span><h2>Scrobbles</h2><i class="ln"></i></div>
+    <div class="sgrid" id="musicStats"></div>
+  </section>
+
+  <section class="sec" id="top">
+    <div class="sh rv"><span class="no">03</span><h2>Most played</h2><i class="ln"></i></div>
+    <div class="two" style="margin-top:0">
+      <div class="card rv spot"><div class="sub" style="margin-bottom:12px">Top artists</div><div class="tabs" id="artistTabs"></div><div id="topArtists"></div></div>
+      <div class="card rv spot" style="--d:2"><div class="sub" style="margin-bottom:12px">Top albums</div><div class="tabs" id="albumTabs"></div><div class="agrid" id="topAlbums"></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="movies" data-sec="movies">
+    <div class="sh rv"><span class="no">04</span><h2>Movies</h2><i class="ln"></i><small id="filmCount"></small></div>
+    <div class="sgrid" id="lbStats"></div>
+    <div class="ctl rv">
+      <input class="search" id="filmSearch" type="search" placeholder="Search films…" aria-label="Search films">
+      <button class="btn sm" id="filmSort" type="button">Newest added ↓</button>
+    </div>
+    <div class="pgrid" id="films"><div class="sk" style="aspect-ratio:2/3"></div><div class="sk" style="aspect-ratio:2/3"></div><div class="sk" style="aspect-ratio:2/3"></div><div class="sk" style="aspect-ratio:2/3"></div></div>
+    <div class="more"><button class="btn sm" id="moreFilms" type="button" hidden>Show more</button></div>
+  </section>
+
+  <section class="sec" id="shows" data-sec="shows">
+    <div class="sh rv"><span class="no">05</span><h2>Shows</h2><i class="ln"></i><small id="showSub"></small></div>
+    <div id="showsBox"><div class="sk" style="height:260px"></div></div>
+  </section>
+
+  <section class="sec" id="games" data-sec="games">
+    <div class="sh rv"><span class="no">06</span><h2>Games</h2><i class="ln"></i></div>
+    <div class="sgrid" id="gameStats" style="grid-template-columns:repeat(3,1fr)"></div>
+    <div class="ctl rv"><button class="btn sm on" id="btnGameGrid" type="button">Posters</button><button class="btn sm" id="btnGameList" type="button">List</button></div>
+    <div id="games-box"><div class="sk" style="height:260px"></div></div>
+  </section>
+
+  <p class="sfoot rv">music via <a href="https://stats.fm/user/1fq150si7yv8askeso5dr1lcv?range=lifetime" target="_blank" rel="noopener">stats.fm</a> · <a href="#" id="lbLink" target="_blank" rel="noopener">letterboxd</a> · hand-curated for the rest<br><span id="updated"></span></p>
+</main>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+<script src="/assets/stats.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# live Open Graph embed (Discord/WhatsApp) for the stats page
+[[edge_functions]]
+  path = "/stats"
+  function = "dynamic-embed"
+
+[[edge_functions]]
+  path = "/stats/"
+  function = "dynamic-embed"
+
+# meeer.lol/stats (no trailing slash) serves the stats page; <base href="/stats/"> keeps relative paths working
+[[redirects]]
+  from = "/stats"
+  to = "/stats/index.html"
+  status = 200
+
+# old subdomain -> new home (only has an effect if stats.meeer.lol is a domain alias of this same site)
+[[redirects]]
+  from = "https://stats.meeer.lol/*"
+  to = "https://www.meeer.lol/stats/:splat"
+  status = 301
+  force = true
