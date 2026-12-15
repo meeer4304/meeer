@@ -5,11 +5,11 @@ const ALLOWED_USERS = ["meeer_x"];
 const UA = { "User-Agent": "meeer.lol-stats/1.0 (personal stats page)" };
 
 const CORS_HEADERS = {
-  "Access-Control-Allow-Origin": "https://www.meeer.lol",
+  "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type",
-  "Vary": "Origin",
 };
+
 
 const decode = s => (s || "")
   .replace(/&amp;/g, "&").replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"')
