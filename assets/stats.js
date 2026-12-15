@@ -1,10 +1,10 @@
 (()=>{
 /* ================= CONFIG ================= */
 const CONFIG={
-  musicProxy:"/.netlify/functions/music",
+  musicProxy:"https://aquamarine-haupia-205f9f.netlify.app/.netlify/functions/music",
   letterboxdUser:"meeer_x",
   letterboxdList:"watched",
-  letterboxdProxy:"/.netlify/functions/letterboxd",
+  letterboxdProxy:"https://aquamarine-haupia-205f9f.netlify.app/.netlify/functions/letterboxd",
   dataFile:"data.json",              // resolved against <base href="/stats/">
   nowPlayingRefreshMs:30000
 };
