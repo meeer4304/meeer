@@ -6,10 +6,9 @@ const STATSDOTFM_USER_ID = "1fq150si7yv8askeso5dr1lcv";
 const STATSDOTFM_API = "https://api.stats.fm/api/v1";
 
 const CORS_HEADERS = {
-  "Access-Control-Allow-Origin": "https://www.meeer.lol",
+  "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type",
-  "Vary": "Origin",
 };
 
 const DAY = 86400000;
